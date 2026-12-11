@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eeeeee;
+}
+
+.app {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(8, 70px);
+  grid-template-rows: repeat(8, 70px);
+  border: 3px solid #333333;
+}
+
+.square {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.light {
+  background: #ecd9b6;
+}
+
+.dark {
+  background: #b58863;
+}
+
+.selected {
+  background: #f6f669;
+}
+
+.target {
+  box-shadow: inset 0 0 0 5px #5a9e3c;
+}
+
+.whitePiece {
+  font-size: 50px;
+  color: white;
+  text-shadow: 0 0 3px black, 0 0 3px black, 0 0 3px black;
+  user-select: none;
+}
+
+.blackPiece {
+  font-size: 50px;
+  color: black;
+  user-select: none;
+}
+
+.panel {
+  width: 260px;
+  background: white;
+  padding: 15px;
+  border: 1px solid #cccccc;
+}
+
+.timer {
+  font-size: 22px;
+  padding: 8px;
+  margin-bottom: 8px;
+  background: #dddddd;
+}
+
+.timer.active {
+  background: #8fd18f;
+}
+
+.message {
+  font-weight: bold;
+  color: #a02020;
+}
+
+.moves {
+  height: 200px;
+  overflow-y: auto;
+  border: 1px solid #cccccc;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.moveRow {
+  display: flex;
+}
+
+.moveNumber {
+  width: 35px;
+}
+
+.moveText {
+  width: 70px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
